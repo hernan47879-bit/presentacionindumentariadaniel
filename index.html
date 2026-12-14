@@ -413,6 +413,15 @@
           </div>
         </article>
       </section>
+      <!-- Identificador de página móvil: Frente / Espalda -->
+      <div class="mobile-pager" id="mobilePager" aria-label="Vista del producto en celular">
+        <button type="button" class="pager-pill active" data-slide="0">
+          <span class="pager-dot"></span> Frente
+        </button>
+        <button type="button" class="pager-pill" data-slide="1">
+          <span class="pager-dot"></span> Espalda
+        </button>
+      </div>
     </div>
   </main>
 
@@ -435,10 +444,77 @@
         p5: document.getElementById("panel-p5")
       };
 
+      // Carrusel móvil automático (izquierda a derecha) con pausa al seleccionar e identificador Frente / Espalda
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const mobileQuery = window.matchMedia("(max-width: 980px)");
+      const pagerBtns = document.querySelectorAll(".pager-pill");
+      let activeProposalKey = "p1";
+      let currentSlide = 0;
+      let autoCarouselTimer = null;
+      let carouselPaused = false;
+
+      function updatePagerUI(slideIndex) {
+        currentSlide = slideIndex;
+        pagerBtns.forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.dataset.slide) === slideIndex);
+        });
+      }
+
+      function goToSlide(slideIndex, smooth = true) {
+        const panel = panels[activeProposalKey];
+        if (!panel || !mobileQuery.matches) return;
+        const targetX = slideIndex === 0 ? 0 : panel.scrollWidth - panel.clientWidth;
+        panel.scrollTo({ left: targetX, behavior: smooth ? "smooth" : "auto" });
+        updatePagerUI(slideIndex);
+      }
+
+      function stopAutoCarousel() {
+        carouselPaused = true;
+        if (autoCarouselTimer) {
+          clearInterval(autoCarouselTimer);
+          autoCarouselTimer = null;
+        }
+      }
+
+      function startAutoCarousel() {
+        if (autoCarouselTimer) clearInterval(autoCarouselTimer);
+        if (reducedMotion || !mobileQuery.matches || carouselPaused) return;
+        autoCarouselTimer = setInterval(() => {
+          if (carouselPaused || !mobileQuery.matches || lightbox.classList.contains("open")) return;
+          const nextSlide = currentSlide === 0 ? 1 : 0;
+          goToSlide(nextSlide, true);
+        }, 3600);
+      }
+
+      // Al tocar, deslizar o seleccionar un cuadro o indicador, se queda quieto
+      Object.values(panels).forEach((panel) => {
+        panel.addEventListener("touchstart", stopAutoCarousel, { passive: true });
+        panel.addEventListener("pointerdown", (e) => {
+          if (mobileQuery.matches) stopAutoCarousel();
+        });
+        panel.addEventListener("scroll", () => {
+          if (!mobileQuery.matches) return;
+          const maxScroll = panel.scrollWidth - panel.clientWidth;
+          if (maxScroll > 10) {
+            const idx = panel.scrollLeft > maxScroll * 0.45 ? 1 : 0;
+            if (idx !== currentSlide) updatePagerUI(idx);
+          }
+        }, { passive: true });
+      });
+
+      pagerBtns.forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          stopAutoCarousel();
+          goToSlide(Number(btn.dataset.slide), true);
+        });
+      });
+
       tabBtns.forEach((btn) => {
         btn.addEventListener("click", (e) => {
           e.stopPropagation();
           const target = btn.dataset.proposal;
+          activeProposalKey = target;
           tabBtns.forEach((b) => {
             const active = b.dataset.proposal === target;
             b.classList.toggle("active", active);
@@ -450,8 +526,25 @@
             panel.classList.toggle("active", show);
             if (show) panel.scrollLeft = 0;
           });
+          carouselPaused = false;
+          updatePagerUI(0);
+          startAutoCarousel();
         });
       });
+
+      mobileQuery.addEventListener("change", () => {
+        if (mobileQuery.matches) {
+          carouselPaused = false;
+          updatePagerUI(0);
+          startAutoCarousel();
+        } else {
+          stopAutoCarousel();
+        }
+      });
+
+      if (mobileQuery.matches) {
+        startAutoCarousel();
+      }
 
       // Visor de imagen ampliada
       const lightbox = document.getElementById("lightbox");
@@ -487,7 +580,6 @@
       const canvas = document.getElementById("bgCanvas");
       if (!canvas) return;
       const ctx = canvas.getContext("2d");
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       let width = 0;
       let height = 0;
