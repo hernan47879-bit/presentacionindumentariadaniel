@@ -77,9 +77,6 @@
             Pantalón Institucional
           </button>
         </div>
-        <p class="lead" id="proposalSubtitle">
-          <strong>Instituto San Diego</strong> · Propuesta 1: Casaca Docente Evasé con Cierre Frontal y Manga Regulable (gabardina/poplin con spandex)
-        </p>
       </header>
 
       <!-- PROPUESTA 1 -->
@@ -429,14 +426,6 @@
   <script>
     (() => {
       // Cambio entre propuestas sin salir de la pantalla
-      const proposalSubtitles = {
-        p1: "<strong>Instituto San Diego</strong> · Propuesta 1: Casaca Docente Evasé con Cierre Frontal y Manga Regulable (gabardina/poplin con spandex)",
-        p2: "<strong>Instituto San Diego</strong> · Propuesta 2: Casaca Docente Escote en V con Cintura Elastizada y Cartera Oculta",
-        p3: "<strong>Instituto San Diego</strong> · Propuesta 3: Chaleco Sastrero Docente de Superposición Modular",
-        p4: "<strong>Instituto San Diego</strong> · Propuesta 4: Guardapolvo / Casaca Docente Con Canesú, Tabla En Espalda Y Vivos Institucionales",
-        p5: "<strong>Instituto San Diego</strong> · Pantalón Institucional Docente de Corte Cómodo y Media Cintura Elastizada"
-      };
-      const subtitleEl = document.getElementById("proposalSubtitle");
       const tabBtns = document.querySelectorAll(".tab-btn");
       const panels = {
         p1: document.getElementById("panel-p1"),
@@ -461,9 +450,6 @@
             panel.classList.toggle("active", show);
             if (show) panel.scrollLeft = 0;
           });
-          if (subtitleEl && proposalSubtitles[target]) {
-            subtitleEl.innerHTML = proposalSubtitles[target];
-          }
         });
       });
 
