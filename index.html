@@ -22,11 +22,19 @@
     <div class="container">
       <!-- Cabecera de marca -->
       <header class="hero">
-        <img
-          src="assets/logo.png"
-          alt="Liberty Wear"
-          class="logo"
-        />
+        <a
+          href="https://www.libertywear.com.ar/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="logo-link"
+          aria-label="Visitar Liberty Wear"
+        >
+          <img
+            src="assets/logo.png"
+            alt="Liberty Wear"
+            class="logo"
+          />
+        </a>
         <div class="proposal-tabs" role="tablist" aria-label="Seleccionar propuesta">
           <button
             class="tab-btn active"
@@ -451,6 +459,7 @@
             const show = key === target;
             panel.hidden = !show;
             panel.classList.toggle("active", show);
+            if (show) panel.scrollLeft = 0;
           });
           if (subtitleEl && proposalSubtitles[target]) {
             subtitleEl.innerHTML = proposalSubtitles[target];
