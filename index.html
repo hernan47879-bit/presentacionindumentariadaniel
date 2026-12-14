@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberty Wear — Propuesta 1 | Instituto San Diego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="presentation" aria-label="Presentación de Liberty Wear">
+    <!-- Fondo blanco con cintas azul marino y partículas que estallan -->
+    <div class="navy-bg" aria-hidden="true">
+      <canvas id="bgCanvas"></canvas>
+    </div>
+
+    <div class="container">
+      <!-- Cabecera de marca -->
+      <header class="hero">
+        <img
+          src="assets/logo.png"
+          alt="Liberty Wear"
+          class="logo"
+        />
+        <div class="proposal-tabs" role="tablist" aria-label="Seleccionar propuesta">
+          <button
+            class="tab-btn active"
+            role="tab"
+            aria-selected="true"
+            data-proposal="p1"
+          >
+            Propuesta 1 · Cuello Mao
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            data-proposal="p2"
+          >
+            Propuesta 2 · Escote en V
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            data-proposal="p3"
+          >
+            Propuesta 3 · Chaleco Sastrero
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            data-proposal="p4"
+          >
+            Propuesta 4 · Guardapolvo Canesú
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            data-proposal="p5"
+          >
+            Pantalón Institucional
+          </button>
+        </div>
+        <p class="lead" id="proposalSubtitle">
+          <strong>Instituto San Diego</strong> · Propuesta 1: Casaca Docente Evasé con Cierre Frontal y Manga Regulable (gabardina/poplin con spandex)
+        </p>
+      </header>
+
+      <!-- PROPUESTA 1 -->
+      <section class="products-grid active" id="panel-p1" role="tabpanel" aria-label="Propuesta 1 - Casaca Docente Evasé">
+        <!-- Cuadro 1: Vista de Frente + Descripción del Diseño -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/casaca-frente.jpg" data-caption="Casaca Docente Evasé con Cierre Frontal y Manga Regulable — Vista de Frente">
+            <img
+              src="assets/casaca-frente.jpg"
+              alt="Vista de frente - Casaca Docente Evasé con Cierre Frontal y Cuello Mao"
+            />
+            <span class="view-tag">Vista de Frente</span>
+          </div>
+
+          <div class="product-info">
+            <h2>1. Descripción del Diseño</h2>
+            <p class="intro">
+              Prenda superior de línea sastrera moderna en azul marino institucional, diseñada para reemplazar al poncho tradicional con una imagen más prolija, estructurada y actual:
+            </p>
+            <ul class="details-list">
+              <li>
+                <strong>Cuello y Acceso:</strong> Cuello Mao de perfil bajo ribeteado con vivo fino en rojo institucional y acceso frontal mediante cierre desmontable al tono, dejando una abertura inferior controlada para mayor amplitud de paso y postura al sentarse.
+              </li>
+              <li>
+                <strong>Corte y Entalle:</strong> Silueta ligeramente evasé (línea A) construida a partir de recortes anatómicos tipo Dior/princesa tanto en el delantero como en la espalda. En la parte trasera incorpora una martingala (presilla fija con botones al tono) a la altura de la cintura que ordena la caída y estiliza la figura sin ajustar.
+              </li>
+              <li>
+                <strong>Sistema de Mangas 2 en 1:</strong> Manga larga sastrera con puño limpio y vivo rojo en la unión, equipada con presilla interna/externa y botón para sujetarla firmemente a altura 3/4.
+              </li>
+              <li>
+                <strong>Bolsillos e Identidad Institucional:</strong>
+                <ul class="sub-list">
+                  <li><strong>Bolsillo superior izquierdo:</strong> Compartimento multifunción diseñado específicamente para portar lapiceras y enganchar anteojos de lectura sin que se caigan al inclinarse, con el escudo del Instituto San Diego bordado sobre el cuerpo del bolsillo.</li>
+                  <li><strong>Dos bolsillos inferiores:</strong> Integrados de forma diagonal en los recortes laterales delanteros, rematados con vivo rojo de 3 mm y gran capacidad de guardado.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cuadro 2: Vista de Espalda + Ventajas Ergonómicas -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/casaca-espalda.jpg" data-caption="Casaca Docente Evasé con Cierre Frontal y Manga Regulable — Vista de Espalda">
+            <img
+              src="assets/casaca-espalda.jpg"
+              alt="Vista de espalda - Casaca Docente Evasé con martingala y recortes anatómicos"
+            />
+            <span class="view-tag">Vista de Espalda</span>
+          </div>
+
+          <div class="product-info">
+            <h2>2. Ventajas Ergonómicas y de Uso en el Aula</h2>
+            <ul class="details-list">
+              <li>
+                <strong>Libertad total de movimiento (Cero tirantez):</strong> La combinación de los recortes anatómicos con el 2% al 3% de spandex de la gabardina/poplin permite escribir en lo alto del pizarrón, levantar los brazos o agacharse junto a los bancos de los alumnos sin que la prenda tire en sisas ni espalda.
+              </li>
+              <li>
+                <strong>Adaptabilidad térmica inmediata:</strong> El sistema de manga larga con presilla de sujeción permite adaptar la misma prenda a distintas temperaturas dentro del aula o entre estaciones (extendida por la mañana, remangada a 3/4 con sujeción firme durante actividades prácticas, evitando que la manga se deslice o se manche con tiza/marcadores).
+              </li>
+              <li>
+                <strong>Mayor seguridad y prolijidad frente al poncho:</strong> Al tener cierre frontal y calce estructurado, la prenda no se engancha con el mobiliario escolar ni se desplaza hacia adelante cuando la docente se inclina sobre los escritorios.
+              </li>
+              <li>
+                <strong>Organización práctica al alcance de la mano:</strong> El bolsillo superior dedicado mantiene los anteojos y la birome seguros y accesibles en todo momento, mientras que los bolsillos inferiores profundos alojan celular, llaves o pañuelos sin deformar la caída de la casaca.
+              </li>
+              <li>
+                <strong>Comodidad al sentarse:</strong> La abertura inferior debajo del cierre y la amplitud evasé en cadera evitan que la prenda se arrugue o tire en la zona abdominal cuando la maestra permanece sentada corrigiendo.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- PROPUESTA 2 -->
+      <section class="products-grid" id="panel-p2" role="tabpanel" aria-label="Propuesta 2 - Casaca Docente Escote en V" hidden>
+        <!-- Cuadro 1: Vista de Frente + Descripción del Diseño -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/casaca2-frente.jpg" data-caption="Casaca Docente Escote en V con Cintura Elastizada y Cartera Oculta — Vista de Frente">
+            <img
+              src="assets/casaca2-frente.jpg"
+              alt="Vista de frente - Casaca Docente Escote en V con Cintura Elastizada y Cartera Oculta"
+            />
+            <span class="view-tag">Vista de Frente</span>
+          </div>
+
+          <div class="product-info">
+            <h2>1. Descripción del Diseño</h2>
+            <p class="intro">
+              Prenda superior de estilo contemporáneo y calce dinámico en azul marino institucional, pensada para ofrecer una silueta favorecedora, práctica y adaptable a distintas contexturas físicas:
+            </p>
+            <ul class="details-list">
+              <li>
+                <strong>Cuello y Acceso:</strong> Escote en V cruzado ribeteado con doble vivo institucional en blanco y rojo, que continúa por la parte posterior del cuello. Cuenta con acceso frontal mediante cartera oculta (broches a presión escondidos), logrando un frente limpio, moderno y sin herrajes a la vista.
+              </li>
+              <li>
+                <strong>Entalle Anatómico:</strong> Cintura elastizada continua tanto en los laterales delanteros como en toda la espalda, permitiendo definir la silueta de forma suave y flexible sin oprimir la zona abdominal.
+              </li>
+              <li>
+                <strong>Sistema de Mangas 2 en 1:</strong> Manga larga con puño limpio ribeteado con vivo fino en rojo, equipada con presilla y botón exterior para remangar y fijar con firmeza a altura 3/4.
+              </li>
+              <li>
+                <strong>Bolsillos Funcionales:</strong>
+                <ul class="sub-list">
+                  <li><strong>Bolsillo superior izquierdo:</strong> Bolsillo plaqué con vivo superior en rojo, ideal para portar lapiceras, anteojos de lectura o sumar el escudo institucional.</li>
+                  <li><strong>Dos bolsillos inferiores de gran capacidad:</strong> Rematados con vivo combinado en blanco y rojo; uno de ellos incorpora cierre de seguridad para resguardar objetos personales de valor (llaves, celular o credenciales) y el otro queda de acceso rápido.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cuadro 2: Vista de Espalda + Ventajas Ergonómicas -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/casaca2-espalda.jpg" data-caption="Casaca Docente Escote en V con Cintura Elastizada y Cartera Oculta — Vista de Espalda">
+            <img
+              src="assets/casaca2-espalda.jpg"
+              alt="Vista de espalda - Casaca Docente Escote en V con cintura elastizada"
+            />
+            <span class="view-tag">Vista de Espalda</span>
+          </div>
+
+          <div class="product-info">
+            <h2>2. Ventajas Ergonómicas y de Uso en el Aula</h2>
+            <ul class="details-list">
+              <li>
+                <strong>Adaptabilidad inmediata a distintas siluetas:</strong> El frunce elástico en cintura y espalda acompaña los movimientos naturales del cuerpo y absorbe variaciones de contorno sin tirar al sentarse, agacharse o inclinarse sobre los bancos de los alumnos.
+              </li>
+              <li>
+                <strong>Seguridad en el guardado:</strong> La combinación de un bolsillo inferior con cierre y otro abierto permite separar objetos delicados o personales (que no se caen al agacharse ni durante actividades recreativas) de los elementos de trabajo cotidiano en el aula.
+              </li>
+              <li>
+                <strong>Confort térmico y libertad de brazos:</strong> Las mangas largas con presilla de sujeción a 3/4 permiten regular la temperatura corporal a lo largo de la jornada y evitan que los puños se deslicen o se ensucien al escribir en el pizarrón o asistir en tareas manuales.
+              </li>
+              <li>
+                <strong>Frente limpio y sin enganches:</strong> Al tener la cartera oculta, no hay botones ni cierres expuestos que puedan engancharse con mochilas, carpetas, guardapolvos de los niños o el mobiliario escolar, además de facilitar una postura y colocación rápida de la prenda.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+      <!-- PROPUESTA 3 -->
+      <section class="products-grid" id="panel-p3" role="tabpanel" aria-label="Propuesta 3 - Chaleco Sastrero Docente" hidden>
+        <!-- Cuadro 1: Vista de Frente + Descripción del Diseño -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/chaleco3-frente.jpg" data-caption="Chaleco Sastrero Docente de Superposición Modular — Vista de Frente">
+            <img
+              src="assets/chaleco3-frente.jpg"
+              alt="Vista de frente - Chaleco Sastrero Docente de Superposición Modular"
+            />
+            <span class="view-tag">Vista de Frente</span>
+          </div>
+
+          <div class="product-info">
+            <h2>1. Descripción del Diseño</h2>
+            <p class="intro">
+              Prenda superior sin mangas de corte sastrero en azul marino institucional, concebida como una evolución estructurada y moderna del poncho tradicional para combinarse con las prendas base que ya utilizan las docentes en el instituto (chomba/polo de manga larga en invierno o remera de manga corta en media estación y verano):
+            </p>
+            <ul class="details-list">
+              <li>
+                <strong>Escote y Terminaciones:</strong> Escote en V amplio y estilizado, rematado con doble vivo fino en blanco y rojo que aporta identidad institucional sin recargar el frente.
+              </li>
+              <li>
+                <strong>Entalle y Ajuste Lateral:</strong> Cuerpo construido con pinzas anatómicas de busto y recortes verticales en delantero y espalda, complementado por trabillas laterales con botón al tono a la altura de la cintura que permiten regular el contorno y mantener la prenda ordenada sobre el cuerpo.
+              </li>
+              <li>
+                <strong>Bolsillos e Identidad Institucional:</strong>
+                <ul class="sub-list">
+                  <li><strong>Bolsillo superior izquierdo:</strong> Compartimento plaqué con vivo blanco y rojo en el borde, diseñado para portar lapiceras y enganchar anteojos de lectura con comodidad, llevando el escudo del Instituto San Diego bordado sobre el frente del bolsillo.</li>
+                  <li><strong>Dos bolsillos inferiores de gran capacidad:</strong> Rematados con vivo combinado en blanco y rojo; uno de ellos incorpora cierre con tirador rojo para resguardar objetos personales de valor y el otro ofrece acceso rápido.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cuadro 2: Vista de Espalda + Ventajas Ergonómicas -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/chaleco3-espalda.jpg" data-caption="Chaleco Sastrero Docente de Superposición Modular — Vista de Espalda">
+            <img
+              src="assets/chaleco3-espalda.jpg"
+              alt="Vista de espalda - Chaleco Sastrero Docente con trabillas laterales"
+            />
+            <span class="view-tag">Vista de Espalda</span>
+          </div>
+
+          <div class="product-info">
+            <h2>2. Ventajas Ergonómicas y de Uso en el Aula</h2>
+            <ul class="details-list">
+              <li>
+                <strong>Versatilidad estacional (Sistema modular):</strong> Al diseñarse sin mangas y con sisas amplias, se superpone con naturalidad sobre la chomba manga larga o la remera manga corta institucional, permitiendo mantener una imagen uniforme durante todo el año sin que la docente sienta calor excesivo ni acumulación de tela en los brazos.
+              </li>
+              <li>
+                <strong>Máxima movilidad de hombros y brazos:</strong> Libera por completo la articulación del hombro y el brazo para escribir en el pizarrón, levantar material didáctico o asistir a los alumnos sin tironeos en sisas ni puños.
+              </li>
+              <li>
+                <strong>Firmeza y seguridad frente al poncho:</strong> A diferencia del poncho abierto, este chaleco envuelve el torso de manera estable y regula el entalle mediante las trabillas laterales, evitando que la prenda se desplace, se vuele en el patio o se enganche con sillas y escritorios al agacharse.
+              </li>
+              <li>
+                <strong>Guardado seguro y organizado:</strong> El bolsillo superior mantiene los anteojos y la birome siempre accesibles y firmes, mientras que el bolsillo inferior con cierre protege llaves, celular o credenciales frente a caídas accidentales durante la jornada escolar.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+      <!-- PROPUESTA 4 -->
+      <section class="products-grid" id="panel-p4" role="tabpanel" aria-label="Propuesta 4 - Guardapolvo / Casaca Docente Con Canesú" hidden>
+        <!-- Cuadro 1: Vista de Frente + Descripción del Diseño -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/guardapolvo4-frente.jpg" data-caption="Guardapolvo / Casaca Docente Con Canesú, Tabla En Espalda Y Vivos Institucionales — Vista de Frente">
+            <img
+              src="assets/guardapolvo4-frente.jpg"
+              alt="Vista de frente - Guardapolvo / Casaca Docente Con Canesú, Tabla En Espalda Y Vivos Institucionales"
+            />
+            <span class="view-tag">Vista de Frente</span>
+          </div>
+
+          <div class="product-info">
+            <h2>1. Descripción del Diseño</h2>
+            <p class="intro">
+              Prenda superior tipo túnica-guardapolvo de largo medio en azul marino institucional, con terminaciones en contraste rojo y construcción pensada para acompañar la actividad dinámica en el aula:
+            </p>
+            <ul class="details-list">
+              <li>
+                <strong>Cuello y Acceso:</strong> Cuello Mao estructurado ribeteado con vivo rojo, combinado con un cierre frontal completo en rojo institucional que aporta identidad visual y facilita una colocación rápida, dejando un pequeño margen libre en el ruedo inferior.
+              </li>
+              <li>
+                <strong>Corte, Canesú y Ruedo:</strong> Delantero con sisas realzadas mediante vivo rojo y ruedo curvo tipo camisero con aberturas laterales pronunciadas, todo bordeado por un bies/vivo rojo continuo. En la espalda incorpora un canesú horizontal con vivo rojo del cual nace un tablón encontrado central (tabla de amplitud) que aporta caída fluida y holgura.
+              </li>
+              <li>
+                <strong>Sistema de Mangas 2 en 1:</strong> Manga larga con puño limpio y vivo fino en rojo, equipada con tira exterior roja y botón para remangar y fijar con seguridad a altura 3/4.
+              </li>
+              <li>
+                <strong>Bolsillos e Identidad Institucional:</strong>
+                <ul class="sub-list">
+                  <li><strong>Bolsillo superior derecho multifunción:</strong> Diseño alto sin tapa con vivo superior rojo, compartimentado para alojar anteojos de lectura y lapiceras de forma independiente y segura.</li>
+                  <li><strong>Escudo institucional:</strong> Bordado directamente sobre el pecho izquierdo, manteniendo despejada el área superior izquierda.</li>
+                  <li><strong>Dos bolsillos inferiores:</strong> Bolsillos plaqué amplios de acceso rápido, rematados con banda superior en rojo institucional.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cuadro 2: Vista de Espalda + Ventajas Ergonómicas -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/guardapolvo4-espalda.jpg" data-caption="Guardapolvo / Casaca Docente Con Canesú, Tabla En Espalda Y Vivos Institucionales — Vista de Espalda">
+            <img
+              src="assets/guardapolvo4-espalda.jpg"
+              alt="Vista de espalda - Guardapolvo Docente con canesú horizontal y tablón encontrado central"
+            />
+            <span class="view-tag">Vista de Espalda</span>
+          </div>
+
+          <div class="product-info">
+            <h2>2. Ventajas Ergonómicas y de Uso en el Aula</h2>
+            <ul class="details-list">
+              <li>
+                <strong>Máxima amplitud dorsal sin perder prolijidad:</strong> El tablón central que parte del canesú trasero ofrece una reserva de tela estratégica en espalda y cadera, permitiendo estirarse hacia lo alto del pizarrón, agacharse o sentarse sin que la prenda tire ni se marque.
+              </li>
+              <li>
+                <strong>Movilidad superior de piernas y cadera:</strong> El ruedo redondeado con aberturas laterales altas evita que el largo del guardapolvo trabe el paso al caminar rápido, subir escaleras o sentarse en sillas bajas de nivel inicial/primaria.
+              </li>
+              <li>
+                <strong>Adaptabilidad térmica durante toda la jornada:</strong> La manga larga con tira y botón de sujeción permite pasar de manga completa a manga 3/4 en segundos, asegurando que el doblez quede firme y no se deslice durante tareas prácticas o de escritura.
+              </li>
+              <li>
+                <strong>Organización compartimentada al alcance de la mano:</strong> El bolsillo superior alto y dividido evita que las lapiceras rayen o golpeen los anteojos dentro del mismo espacio, manteniendo ambos elementos firmes incluso al inclinarse sobre los escritorios, mientras que los bolsillos inferiores profundos alojan celular y material de trabajo con acceso inmediato.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+      <!-- PROPUESTA 5: PANTALÓN INSTITUCIONAL -->
+      <section class="products-grid" id="panel-p5" role="tabpanel" aria-label="Pantalón Institucional Docente" hidden>
+        <!-- Cuadro 1: Vista de Frente + Descripción del Diseño -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/pantalon5-frente.jpg" data-caption="Pantalón Institucional Docente de Corte Cómodo y Media Cintura Elastizada — Vista de Frente">
+            <img
+              src="assets/pantalon5-frente.jpg"
+              alt="Vista de frente - Pantalón Institucional Docente de Corte Cómodo y Media Cintura Elastizada"
+            />
+            <span class="view-tag">Vista de Frente</span>
+          </div>
+
+          <div class="product-info">
+            <h2>1. Descripción del Diseño</h2>
+            <p class="intro">
+              Prenda inferior de línea sastrera relajada en azul marino institucional, diseñada para acompañar cualquiera de las propuestas superiores con un calce prolijo, versátil y adaptable a todo tipo de siluetas:
+            </p>
+            <ul class="details-list">
+              <li>
+                <strong>Cintura Mixta (Media Cintura Elastizada):</strong> Frente plano de estética sastrera con pretina lisa, pasacintos reforzados, cierre frontal con cartera y botón al tono, combinado con pretina trasera elastizada (de costura lateral a costura lateral) que ofrece un ajuste flexible y seguro.
+              </li>
+              <li>
+                <strong>Corte y Silueta:</strong> Tiro medio-alto anatómico con holgura controlada en cadera y muslos, y caída recta hasta el tobillo, logrando un equilibrio entre presencia formal y comodidad cotidiana.
+              </li>
+              <li>
+                <strong>Bolsillos Funcionales:</strong>
+                <ul class="sub-list">
+                  <li><strong>Dos bolsillos laterales delanteros (corte diagonal):</strong> Amplios y profundos, con atraques de seguridad en los extremos para mayor resistencia al uso diario.</li>
+                  <li><strong>Dos bolsillos traseros ojalados:</strong> Terminación limpia que aporta estructura visual en la parte posterior sin sumar volumen.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cuadro 2: Vista de Espalda + Ventajas Ergonómicas -->
+        <article class="product-card">
+          <div class="photo-slot" data-zoom="assets/pantalon5-espalda.jpg" data-caption="Pantalón Institucional Docente de Corte Cómodo y Media Cintura Elastizada — Vista de Espalda">
+            <img
+              src="assets/pantalon5-espalda.jpg"
+              alt="Vista de espalda - Pantalón Institucional Docente con pretina trasera elastizada y bolsillos ojalados"
+            />
+            <span class="view-tag">Vista de Espalda</span>
+          </div>
+
+          <div class="product-info">
+            <h2>2. Ventajas Ergonómicas y de Uso en el Aula</h2>
+            <ul class="details-list">
+              <li>
+                <strong>Ajuste anatómico sin presión abdominal:</strong> La combinación de frente sastrero liso con espalda elastizada permite que la cintura ceda y se adapte al sentarse en sillas bajas, agacharse junto a los bancos de los alumnos o incorporar prendas por dentro (como chombas o remeras) sin apretar ni bajarse en la zona lumbar.
+              </li>
+              <li>
+                <strong>Libertad de movimiento en piernas y rodillas:</strong> El corte recto cómodo junto con la elasticidad de la gabardina/poplin con spandex evita tirantez en tiro y rodillas al caminar, subir escaleras o realizar actividades dinámicas en el aula o el patio.
+              </li>
+              <li>
+                <strong>Guardado práctico y seguro:</strong> Los bolsillos laterales profundos permiten llevar celular, llaves o pañuelos al alcance de la mano sin que se salgan al sentarse ni deformen la caída de la pierna.
+              </li>
+              <li>
+                <strong>Imagen prolija durante toda la jornada:</strong> Mantiene una apariencia limpia y formal tanto si se utiliza con las casacas por fuera como con la prenda superior por dentro, garantizando uniformidad estética en todo el cuerpo docente.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <!-- Visor ampliado al hacer clic en una foto -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script>
+    (() => {
+      // Cambio entre propuestas sin salir de la pantalla
+      const proposalSubtitles = {
+        p1: "<strong>Instituto San Diego</strong> · Propuesta 1: Casaca Docente Evasé con Cierre Frontal y Manga Regulable (gabardina/poplin con spandex)",
+        p2: "<strong>Instituto San Diego</strong> · Propuesta 2: Casaca Docente Escote en V con Cintura Elastizada y Cartera Oculta",
+        p3: "<strong>Instituto San Diego</strong> · Propuesta 3: Chaleco Sastrero Docente de Superposición Modular",
+        p4: "<strong>Instituto San Diego</strong> · Propuesta 4: Guardapolvo / Casaca Docente Con Canesú, Tabla En Espalda Y Vivos Institucionales",
+        p5: "<strong>Instituto San Diego</strong> · Pantalón Institucional Docente de Corte Cómodo y Media Cintura Elastizada"
+      };
+      const subtitleEl = document.getElementById("proposalSubtitle");
+      const tabBtns = document.querySelectorAll(".tab-btn");
+      const panels = {
+        p1: document.getElementById("panel-p1"),
+        p2: document.getElementById("panel-p2"),
+        p3: document.getElementById("panel-p3"),
+        p4: document.getElementById("panel-p4"),
+        p5: document.getElementById("panel-p5")
+      };
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const target = btn.dataset.proposal;
+          tabBtns.forEach((b) => {
+            const active = b.dataset.proposal === target;
+            b.classList.toggle("active", active);
+            b.setAttribute("aria-selected", String(active));
+          });
+          Object.entries(panels).forEach(([key, panel]) => {
+            const show = key === target;
+            panel.hidden = !show;
+            panel.classList.toggle("active", show);
+          });
+          if (subtitleEl && proposalSubtitles[target]) {
+            subtitleEl.innerHTML = proposalSubtitles[target];
+          }
+        });
+      });
+
+      // Visor de imagen ampliada
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxCaption = document.getElementById("lightboxCaption");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      document.querySelectorAll(".photo-slot[data-zoom]").forEach((slot) => {
+        slot.addEventListener("click", (e) => {
+          e.stopPropagation();
+          lightboxImg.src = slot.dataset.zoom;
+          lightboxImg.alt = slot.dataset.caption;
+          lightboxCaption.textContent = slot.dataset.caption;
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightbox.setAttribute("aria-hidden", "true");
+      }
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+      });
+
+      // Fondo blanco con cintas azul marino y partículas que estallan
+      const canvas = document.getElementById("bgCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      let time = 0;
+
+      const sparkles = Array.from({ length: 42 }, () => ({
+        x: Math.random(),
+        y: Math.random(),
+        r: 1.2 + Math.random() * 2.4,
+        vx: (Math.random() - 0.5) * 0.00018,
+        vy: -(0.00008 + Math.random() * 0.00022),
+        phase: Math.random() * Math.PI * 2,
+        speed: 0.012 + Math.random() * 0.02
+      }));
+
+      const bursts = [];
+      const burstShades = [
+        [11, 31, 58],
+        [18, 52, 102],
+        [27, 78, 148],
+        [8, 22, 44]
+      ];
+
+      function spawnBurst(cx, cy) {
+        const particles = [];
+        const count = 22 + Math.floor(Math.random() * 12);
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.35;
+          const speed = 1.4 + Math.random() * 3.4;
+          const shade = burstShades[Math.floor(Math.random() * burstShades.length)];
+          particles.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            r: 1.6 + Math.random() * 3.2,
+            life: 1,
+            decay: 0.012 + Math.random() * 0.014,
+            shade
+          });
+        }
+        bursts.push({
+          x: cx,
+          y: cy,
+          radius: 8,
+          maxRadius: 110 + Math.random() * 85,
+          bloomLife: 1,
+          particles
+        });
+      }
+
+      let nextBurstTime = 20;
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function drawWaveLines(t) {
+        const lineCount = 18;
+        const step = 10;
+
+        for (let i = 0; i < lineCount; i++) {
+          const norm = i / (lineCount - 1);
+          const centerOffset = (norm - 0.5) * (height * 0.24);
+          const edgeFade = Math.sin(norm * Math.PI);
+          const alpha = 0.06 + edgeFade * 0.22;
+
+          ctx.beginPath();
+          for (let x = -step; x <= width + step; x += step) {
+            const xn = x / Math.max(width, 1);
+            const y =
+              height * 0.52 +
+              centerOffset * (0.65 + 0.35 * Math.sin(xn * 2.4 + t * 0.5)) +
+              Math.sin(xn * 3.8 - t * 0.8 + norm * 2.2) * (height * 0.095) +
+              Math.cos(xn * 1.9 + t * 0.45 - norm * 1.4) * (height * 0.055);
+
+            if (x === -step) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+
+          ctx.strokeStyle =
+            i % 3 === 0
+              ? `rgba(11, 31, 58, ${alpha * 1.15})`
+              : `rgba(22, 62, 118, ${alpha * 0.85})`;
+          ctx.lineWidth = i % 5 === 0 ? 2 : 1.15;
+          ctx.stroke();
+        }
+      }
+
+      function draw() {
+        const bgGrad = ctx.createLinearGradient(0, 0, width * 0.4, height);
+        bgGrad.addColorStop(0, "#ffffff");
+        bgGrad.addColorStop(0.6, "#f8fafd");
+        bgGrad.addColorStop(1, "#f1f5fa");
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.save();
+        drawWaveLines(time);
+
+        for (const s of sparkles) {
+          if (!reducedMotion) {
+            s.x += s.vx;
+            s.y += s.vy;
+            s.phase += s.speed;
+            if (s.y < -0.05) s.y = 1.05;
+            if (s.x < -0.05) s.x = 1.05;
+            if (s.x > 1.05) s.x = -0.05;
+          }
+
+          const pulse = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(s.phase));
+          const sx = s.x * width;
+          const sy = s.y * height;
+
+          const pGrad = ctx.createRadialGradient(sx, sy, 0, sx, sy, s.r * 2.2);
+          pGrad.addColorStop(0, `rgba(11, 31, 58, ${pulse * 0.24})`);
+          pGrad.addColorStop(0.5, `rgba(30, 74, 138, ${pulse * 0.1})`);
+          pGrad.addColorStop(1, "rgba(11, 31, 58, 0)");
+
+          ctx.beginPath();
+          ctx.arc(sx, sy, s.r * 2.2, 0, Math.PI * 2);
+          ctx.fillStyle = pGrad;
+          ctx.fill();
+        }
+
+        if (!reducedMotion) {
+          nextBurstTime -= 1;
+          if (nextBurstTime <= 0) {
+            spawnBurst(
+              width * (0.12 + Math.random() * 0.76),
+              height * (0.14 + Math.random() * 0.72)
+            );
+            nextBurstTime = 55 + Math.floor(Math.random() * 55);
+          }
+        }
+
+        for (let b = bursts.length - 1; b >= 0; b--) {
+          const burst = bursts[b];
+
+          if (burst.bloomLife > 0) {
+            burst.radius += (burst.maxRadius - burst.radius) * 0.07;
+            burst.bloomLife -= 0.015;
+
+            const bloomAlpha = Math.max(0, burst.bloomLife);
+            const bloomGrad = ctx.createRadialGradient(
+              burst.x,
+              burst.y,
+              0,
+              burst.x,
+              burst.y,
+              burst.radius
+            );
+            bloomGrad.addColorStop(0, `rgba(11, 31, 58, ${bloomAlpha * 0.32})`);
+            bloomGrad.addColorStop(0.55, `rgba(22, 62, 118, ${bloomAlpha * 0.16})`);
+            bloomGrad.addColorStop(1, "rgba(11, 31, 58, 0)");
+
+            ctx.beginPath();
+            ctx.arc(burst.x, burst.y, burst.radius, 0, Math.PI * 2);
+            ctx.fillStyle = bloomGrad;
+            ctx.fill();
+          }
+
+          for (let p = burst.particles.length - 1; p >= 0; p--) {
+            const pt = burst.particles[p];
+            pt.x += pt.vx;
+            pt.y += pt.vy;
+            pt.vx *= 0.965;
+            pt.vy *= 0.965;
+            pt.life -= pt.decay;
+
+            if (pt.life <= 0) {
+              burst.particles.splice(p, 1);
+              continue;
+            }
+
+            const [r, g, bl] = pt.shade;
+            ctx.beginPath();
+            ctx.arc(pt.x, pt.y, pt.r * (0.6 + 0.4 * pt.life), 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${r}, ${g}, ${bl}, ${pt.life * 0.85})`;
+            ctx.fill();
+          }
+
+          if (burst.bloomLife <= 0 && burst.particles.length === 0) {
+            bursts.splice(b, 1);
+          }
+        }
+
+        ctx.restore();
+
+        if (!reducedMotion) {
+          time += 0.014;
+          requestAnimationFrame(draw);
+        }
+      }
+
+      if (!reducedMotion) {
+        window.addEventListener("pointerdown", (e) => {
+          spawnBurst(e.clientX, e.clientY);
+        });
+      }
+
+      window.addEventListener("resize", () => {
+        resize();
+        if (reducedMotion) draw();
+      });
+
+      resize();
+      draw();
+    })();
+  </script>
+</body>
+</html>
