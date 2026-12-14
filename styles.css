@@ -87,8 +87,8 @@ body {
 }
 
 .logo {
-  width: clamp(190px, 23vw, 280px);
-  max-height: 12dvh;
+  width: clamp(240px, 29vw, 350px);
+  max-height: 16dvh;
   height: auto;
   object-fit: contain;
   user-select: none;
@@ -241,7 +241,7 @@ body {
 }
 
 .product-info h2 {
-  font-size: clamp(0.95rem, 1.3vw, 1.12rem);
+  font-size: clamp(1.08rem, 1.45vw, 1.28rem);
   font-weight: 700;
   color: var(--white);
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
@@ -249,22 +249,22 @@ body {
 }
 
 .product-info .intro {
-  font-size: clamp(0.75rem, 0.95vw, 0.84rem);
-  line-height: 1.42;
-  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(0.88rem, 1.08vw, 0.98rem);
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .details-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.42rem;
+  gap: 0.55rem;
 }
 
 .details-list > li {
-  font-size: clamp(0.73rem, 0.92vw, 0.82rem);
-  line-height: 1.4;
-  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(0.85rem, 1.04vw, 0.95rem);
+  line-height: 1.44;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .details-list strong {
@@ -360,8 +360,8 @@ body {
   }
 
   .logo {
-    width: clamp(150px, 42vw, 210px);
-    max-height: 9dvh;
+    width: clamp(190px, 52vw, 260px);
+    max-height: 13dvh;
   }
 
   .proposal-tabs {
@@ -394,7 +394,7 @@ body {
     flex: 0 0 100%;
     scroll-snap-align: center;
     grid-template-columns: 1fr;
-    grid-template-rows: 58% 1fr;
+    grid-template-rows: 52% 1fr;
     gap: 0.65rem;
     padding: 0.75rem;
     border-radius: 20px;
@@ -409,13 +409,13 @@ body {
   }
 
   .product-info h2 {
-    font-size: 0.92rem;
+    font-size: 1.04rem;
   }
 
   .product-info .intro,
   .details-list > li {
-    font-size: 0.76rem;
-    line-height: 1.38;
+    font-size: 0.9rem;
+    line-height: 1.44;
   }
 }
 
